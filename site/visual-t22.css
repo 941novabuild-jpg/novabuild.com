@@ -29,3 +29,18 @@
     margin-top: 20px;
   }
 }
+
+@media (max-width:760px) {
+  /* 放大手机副标题并收紧行距；回迁到首页 .editorial-hero .hero-copy .intro 的手机规则，调整原 14px 字号和基础行高 1.65。 */
+  .editorial-hero .hero-copy .intro {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
+
+@media (min-width:1000px) {
+  /* 放大桌面副标题；在首页 .editorial-hero .hero-copy .intro 的桌面断点覆盖基础字号 15px。 */
+  .editorial-hero .hero-copy .intro {
+    font-size: 16px;
+  }
+}
