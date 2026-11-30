@@ -10,3 +10,22 @@
     padding-top: 0;
   }
 }
+
+/* 补回按钮上方间距；回迁到首页 .hero-summary .hero-start 的 16px 规则，覆盖实际按钮。≤900px 的摘要最终为块布局。 */
+.editorial-hero .hero-summary > .button {
+  margin-top: 16px;
+}
+
+@media (max-width:480px) {
+  /* 窄手机增加段后留白；回迁到首页 .hero-start 的 ≤480px 规则，将原有 18px 间距用于实际按钮。 */
+  .editorial-hero .hero-summary > .button {
+    margin-top: 18px;
+  }
+}
+
+@media (min-width:1000px) {
+  /* 桌面增加段后留白；回迁到首页 .editorial-hero .hero-start 的 ≥1000px 规则，将原有 20px 间距用于实际按钮。 */
+  .editorial-hero .hero-summary > .button {
+    margin-top: 20px;
+  }
+}
